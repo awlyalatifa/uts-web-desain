@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOUNDWAVE FEST 2025</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#020b2d;
+    color:white;
+}
+
+/* Navbar */
+.navbar{
+    background:#020b2d;
+    box-shadow:0 3px 20px rgba(0,0,0,0.5);
+}
+
+.navbar-brand{
+    color:#ff2e92 !important;
+    font-weight:800;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+}
+
+.nav-link:hover{
+    color:#ff2e92 !important;
+}
+
+/* Hero */
+.hero{
+    background:
+    linear-gradient(rgba(0,0,40,.65),rgba(0,0,40,.65)),
+    url('https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f');
+    background-size:cover;
+    background-position:center;
+    padding:180px 0 120px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:5rem;
+    font-weight:800;
+}
+
+.hero span{
+    color:#ff2e92;
+}
+
+.hero p{
+    color:#ddd;
+    font-size:1.2rem;
+}
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    color:white;
+    font-weight:700;
+    margin-bottom:35px;
+}
+
+.soal-label{
+    background:#ff2e92;
+    padding:8px 18px;
+    border-radius:50px;
+    font-weight:bold;
+    display:inline-block;
+    margin-bottom:20px;
+}
+
+/* Card */
+.artist-card,
+.ticket-card,
+.card{
+    background:#05194f;
+    border:1px solid #1d5fff;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.artist-card:hover,
+.ticket-card:hover,
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:
+    0 0 20px rgba(255,46,146,.6),
+    0 0 30px rgba(29,95,255,.5);
+}
+
+.artist-card{
+    padding:30px;
+    text-align:center;
+    height:100%;
+}
+
+.artist-card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #ff2e92;
+}
+
+.artist-card h5{
+    margin-top:20px;
+    font-weight:700;
+}
+
+.artist-card p{
+    color:#ddd;
+}
+
+/* Table */
+.table{
+    color:white;
+}
+
+.table td,
+.table th{
+    border-color:#1d5fff;
+}
+
+.thead-dark{
+    background:linear-gradient(90deg,#ff2e92,#1d5fff);
+}
+
+/* Form */
+.form-control{
+    background:#02133d;
+    border:1px solid #1d5fff;
+    color:white;
+}
+
+.form-control:focus{
+    background:#02133d;
+    color:white;
+    border-color:#ff2e92;
+    box-shadow:none;
+}
+
+.form-text{
+    color:#bbb;
+}
+
+/* Button */
+.btn-danger{
+    background:linear-gradient(90deg,#ff2e92,#1d5fff);
+    border:none;
+    border-radius:50px;
+}
+
+.btn-danger:hover{
+    opacity:.9;
+}
+
+.btn-outline-danger{
+    border-color:#ff2e92;
+    color:#ff2e92;
+    border-radius:50px;
+}
+
+.btn-outline-danger:hover{
+    background:#ff2e92;
+    border-color:#ff2e92;
+}
+
+/* Ticket */
+.ticket-card{
+    padding:35px;
+    text-align:center;
+    height:100%;
+}
+
+.type{
+    font-size:1.4rem;
+    font-weight:700;
+}
+
+.price{
+    font-size:2.8rem;
+    color:#ff2e92;
+    font-weight:800;
+}
+
+.ticket-card ul{
+    text-align:left;
+    margin-top:20px;
+}
+
+/* Footer */
+footer{
+    background:#01061d;
+    padding:30px;
+    text-align:center;
+    color:#bbb;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand" href="#">
+🎵 SOUNDWAVE FEST 2025
+</a>
+
+<button class="navbar-toggler" data-toggle="collapse" data-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ml-auto">
+<li class="nav-item"><a class="nav-link" href="#lineup">Lineup</a></li>
+<li class="nav-item"><a class="nav-link" href="#jadwal">Jadwal</a></li>
+<li class="nav-item"><a class="nav-link" href="#daftar">Tiket</a></li>
+<li class="nav-item"><a class="nav-link" href="#harga">Harga</a></li>
+<li class="nav-item"><a class="nav-link" href="#kontak">Hubungi</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<div class="container">
+
+<h1>
+SOUNDWAVE <span>FEST 2025</span>
+</h1>
+
+<p>Festival Musik Terbesar Tahun Ini</p>
+
+<p>
+📅 15–17 Agustus 2025 |
+📍 Gelora Bung Karno, Jakarta
+</p>
+
+<a href="#daftar" class="btn btn-danger btn-lg mt-4">
+Beli Tiket
+</a>
+
+</div>
+</div>
+
+<!-- LINEUP -->
+<section id="lineup">
+<div class="container">
+
+<span class="soal-label">SOAL 1</span>
+<h2 class="section-title">LINEUP ARTIS</h2>
+
+<div class="row">
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="artist-card">
+<img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a">
+<h5>Rocket Ignition</h5>
+<p>Hard Rock | Jakarta</p>
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="artist-card">
+<img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f">
+<h5>Midnight Echo</h5>
+<p>Indie Pop | Bandung</p>
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="artist-card">
+<img src="https://images.unsplash.com/photo-1501612780327-45045538702b">
+<h5>Thunder Hollow</h5>
+<p>Metal | Surabaya</p>
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="artist-card">
+<img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81">
+<h5>The Wanderers</h5>
+<p>Acoustic | Yogyakarta</p>
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="artist-card">
+<img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2">
+<h5>Solar Drift</h5>
+<p>Psychedelic | Bali</p>
+</div>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4 mb-4">
+<div class="artist-card">
+<img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
+<h5>Iron Canvas</h5>
+<p>Progressive | Medan</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- JADWAL -->
+<section id="jadwal">
+<div class="container">
+
+<span class="soal-label">SOAL 2</span>
+<h2 class="section-title">JADWAL PENAMPILAN</h2>
+
+<div class="table-responsive">
+<table class="table table-bordered table-striped table-hover">
+
+<thead class="thead-dark">
+<tr>
+<th>Hari</th>
+<th>Waktu</th>
+<th>Artis</th>
+<th>Genre</th>
+<th>Panggung</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>15 Agustus</td>
+<td>18.00-19.30</td>
+<td>The Wanderers</td>
+<td>Acoustic</td>
+<td>Stage B</td>
+</tr>
+
+<tr>
+<td>15 Agustus</td>
+<td>20.00-22.00</td>
+<td>Midnight Echo</td>
+<td>Indie Pop</td>
+<td>Main Stage</td>
+</tr>
+
+<tr>
+<td>16 Agustus</td>
+<td>17.00-18.30</td>
+<td>Solar Drift</td>
+<td>Psychedelic</td>
+<td>Stage B</td>
+</tr>
+
+<tr>
+<td>16 Agustus</td>
+<td>19.30-21.30</td>
+<td>Thunder Hollow</td>
+<td>Metal</td>
+<td>Main Stage</td>
+</tr>
+
+<tr>
+<td>17 Agustus</td>
+<td>18.00-19.00</td>
+<td>Iron Canvas</td>
+<td>Progressive</td>
+<td>Stage B</td>
+</tr>
+
+<tr>
+<td>17 Agustus</td>
+<td>20.00-22.30</td>
+<td>Rocket Ignition</td>
+<td>Hard Rock</td>
+<td>Main Stage</td>
+</tr>
+</tbody>
+
+</table>
+</div>
+
+</div>
+</section>
+
+<!-- BELI TIKET -->
+<section id="daftar">
+<div class="container">
+
+<span class="soal-label">SOAL 3</span>
+<h2 class="section-title">BELI TIKET</h2>
+
+<div class="row justify-content-center">
+<div class="col-md-7">
+
+<div class="card p-4">
+
+<div class="form-group">
+<label>Nama Lengkap</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="form-group">
+<label>Email</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="form-group">
+<label>Nomor Telepon</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="form-group">
+<label>Jenis Tiket</label>
+<select class="form-control">
+<option>Regular</option>
+<option>VIP</option>
+<option>VVIP</option>
+</select>
+</div>
+
+<div class="form-group">
+<label>Jumlah Tiket</label>
+<input type="number" class="form-control" value="1">
+<small class="form-text">
+Maksimal pembelian 10 tiket.
+</small>
+</div>
+
+<div class="form-check mb-4">
+<input type="checkbox" class="form-check-input">
+<label class="form-check-label">
+Saya menyetujui syarat dan ketentuan.
+</label>
+</div>
+
+<button class="btn btn-danger btn-lg btn-block">
+BELI TIKET SEKARANG
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- HARGA -->
+<section id="harga">
+<div class="container">
+
+<span class="soal-label">SOAL 4</span>
+<h2 class="section-title">HARGA TIKET</h2>
+
+<div class="row">
+
+<div class="col-md-4 mb-4">
+<div class="ticket-card">
+<div class="type">REGULAR</div>
+<div class="price">Rp150.000</div>
+
+<ul>
+<li>Akses 1 Hari</li>
+<li>Merchandise Gratis</li>
+<li>Area Regular</li>
+</ul>
+
+<button class="btn btn-outline-danger btn-block">
+Beli Tiket
+</button>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="ticket-card">
+<div class="type">VIP</div>
+<div class="price">Rp350.000</div>
+
+<ul>
+<li>Akses 3 Hari</li>
+<li>Kaos Eksklusif</li>
+<li>Area Dekat Panggung</li>
+</ul>
+
+<button class="btn btn-danger btn-block">
+Beli Tiket
+</button>
+</div>
+</div>
+
+<div class="col-md-4 mb-4">
+<div class="ticket-card">
+<div class="type">VVIP</div>
+<div class="price">Rp750.000</div>
+
+<ul>
+<li>Meet & Greet Artis</li>
+<li>Merchandise Eksklusif</li>
+<li>Area Terdepan</li>
+</ul>
+
+<button class="btn btn-danger btn-block">
+Beli Tiket
+</button>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- HUBUNGI KAMI -->
+<section id="kontak">
+<div class="container">
+
+<span class="soal-label">SOAL 5</span>
+<h2 class="section-title">HUBUNGI KAMI</h2>
+
+<div class="row">
+
+<div class="col-md-6 mb-4">
+<div class="card p-4 h-100">
+
+<h4>📍 Lokasi</h4>
+<p>Gelora Bung Karno, Jakarta</p>
+
+<h4>📧 Email</h4>
+<p>info@soundwavefest.com</p>
+
+<h4>📞 Telepon</h4>
+<p>0812-3456-7890</p>
+
+</div>
+</div>
+
+<div class="col-md-6 mb-4">
+<div class="card p-4 h-100">
+
+<h4>🌐 Media Sosial</h4>
+
+<p>Instagram : @soundwavefest</p>
+<p>Twitter/X : @soundwavefestID</p>
+
+<hr style="border-color:#1d5fff">
+
+<h4>Sampai Jumpa di SOUNDWAVE FEST 2025!</h4>
+<p>Festival musik terbesar dengan puluhan artis terbaik Indonesia.</p>
+
+<button class="btn btn-danger btn-block">
+Pesan Tiket Sekarang
+</button>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+© 2025 SOUNDWAVE FEST. All Rights Reserved.
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
